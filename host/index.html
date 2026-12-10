@@ -506,7 +506,7 @@ function renderScreen(host,st){
     inner='<div class="in"><div class="stampbig">'+esc(sc.name||('Подсказка '+sc.n))+'</div><div class="hintcard"><p>'+esc(sc.text)+'</p></div></div>';
   }
   const tt=st.cfg.showTimer?timerText(st):'';
-  const chip=tt&&!(sc&&sc.role==='break'&&st.run.state==='paused')?'<div class="chip" data-chip>'+esc(tt)+'</div>':'';
+  const chip=tt&&!isRes&&!(sc&&sc.role==='break'&&st.run.state==='paused')?'<div class="chip" data-chip>'+esc(tt)+'</div>':'';
   const cls='scr bg-'+bg+(img?' has-img':'');
   const style=img?'background-image:url('+JSON.stringify(img)+');':'';
   const sig=cls+'|'+style.length+'|'+inner;
