@@ -740,6 +740,7 @@ $('bNewCode').addEventListener('click',()=>{
   const b=$('bNewCode');
   if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Новая игра: команды и коды обнулятся. Ещё раз?';setTimeout(()=>{b.dataset.armed='';b.textContent='Новая игра';},4000);return;}
   b.dataset.armed='';b.textContent='Новая игра';
+  if(ST.code)HQ.rpc('hq_game_set',{p_key:HQ.HOSTKEY,p_code:ST.code,p_state:'closed',p_t:Date.now(),p_created:ST.created||Date.now()}).catch(()=>{});
   ST.code=newCode();ST.created=Date.now();ST.given={};resetRun();watchTeams();
 });
 $('bMake').addEventListener('click',()=>{const k=Math.max(1,Math.min(30,parseInt($('tCount').value,10)||1));makeTeams(k);});

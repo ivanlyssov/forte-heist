@@ -628,7 +628,7 @@ const Sync=(function(){
   async function pollOnce(){
     try{
       const d=await HQ.rpc('hq_poll',{p_code:code,p_upd:upd});
-      if(d.nf){setNet(false);return;}
+      if(d.nf||d.state==='closed'){kickOut();return;}
       setNet(true);
       Net.feed(d);
       if(d.doc){upd=d.upd;if(mergeInto(S,d.doc)){saveLocal();onChg();}if(dirty)schedule();}
@@ -644,6 +644,11 @@ const Sync=(function(){
   return {init,lookup,start,schedule,claimName,mergeInto,get on(){return on;}};
 })();
 
+function kickOut(){
+  if(Net.test)return;
+  try{localStorage.removeItem(KEY);localStorage.removeItem('fh-tc');sessionStorage.setItem('fh-new','1');}catch(e){}
+  location.href=location.pathname;
+}
 const Team={code:'',game:''};
 const Net=(function(){
   let test=false,state=null;
@@ -673,6 +678,7 @@ function showGate(kind){
     end:['Дело закрыто','Спасибо за игру!','Вы отлично поработали. Итоги объявит ведущий.']
   }[kind];
   $('gStamp').textContent=cfg[0];T.textContent=cfg[1];X.textContent=cfg[2];
+  try{if(kind==='code'&&sessionStorage.getItem('fh-new')){T.textContent='Новая игра';X.textContent='Ведущий запустил игру заново. Введите НОВЫЙ код команды с карточки.';}}catch(e){}
   $('gCodeForm').hidden=kind!=='code';
   $('gHostBtn').hidden=kind!=='end';
   if(kind!=='end'){$('gHostForm').hidden=true;$('gResult').hidden=true;}
