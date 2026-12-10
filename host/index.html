@@ -70,34 +70,46 @@ textarea{resize:vertical;min-height:84px;line-height:1.45}
 .net{font-size:13px}.net.ok{color:var(--ok)}.net.bad{color:var(--stamp)}
 [hidden]{display:none!important}
 /* ===== экран зала ===== */
-.scr{position:absolute;inset:0;overflow:hidden;color:#efe6c8;font-family:var(--f-display);background:#131a18 center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center;container-type:inline-size}
-.scr.bg-wall{background-color:#1a2420;background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 3px,transparent 3px 26px),radial-gradient(120% 90% at 50% 20%,#2a3a33,#0e1412)}
-.scr.bg-night{background-color:#0a0f14;background-image:radial-gradient(60% 50% at 70% 25%,rgba(244,231,176,.28),transparent 70%),linear-gradient(180deg,#101820,#05080b)}
+.scr{position:absolute;inset:0;overflow:hidden;color:#f5f1e3;font-family:var(--f-display);background:#0b1a36 center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center;container-type:size}
+.scr.bg-wall{background-color:#0d2147;background-image:radial-gradient(90% 70% at 50% 0%,#24497f,rgba(13,33,71,0) 70%),linear-gradient(180deg,#12305f,#06122b)}
+.scr.bg-night{background-color:#050c1d;background-image:radial-gradient(60% 50% at 75% 20%,rgba(160,205,255,.28),transparent 70%),linear-gradient(180deg,#0a1a3a,#030712)}
 .scr.bg-paper{background-color:#e5dbb9;color:#26231c;background-image:repeating-linear-gradient(0deg,rgba(0,0,0,.025) 0 1px,transparent 1px 4px)}
-.scr.bg-red{background-color:#3a0f0c;background-image:radial-gradient(80% 70% at 50% 40%,#6a1a14,#210806)}
+.scr.bg-red{background-color:#4a0f14;background-image:radial-gradient(80% 70% at 50% 40%,#8a1f26,#2a070b)}
 .scr.has-img::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.7))}
-.scr .in{position:relative;width:88%;max-height:90%;display:flex;flex-direction:column;align-items:center;gap:2.2cqw}
-.scr .k{font-family:var(--f-label);letter-spacing:.35em;text-transform:uppercase;font-size:2cqw;opacity:.85}
-.scr h1{font-size:8cqw;line-height:1.02;margin:0;text-transform:uppercase;text-wrap:balance;letter-spacing:.01em}
-.scr h3{font-size:3.2cqw;margin:0;font-weight:400;font-style:italic}
-.scr p{font-size:3cqw;line-height:1.35;margin:0;white-space:pre-wrap;text-wrap:balance;max-width:92%}
-.scr .stampbig{border:.5cqw solid #e2594b;color:#e2594b;font-family:var(--f-label);font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:3.4cqw;padding:.6cqw 2.6cqw;transform:rotate(-3deg)}
+.scr:not(.bg-paper)::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22%3E%3Ccircle cx=%2287%22 cy=%2243%22 r=%222.0%22 fill=%22%23fff%22 fill-opacity=%220.9%22/%3E%3Ccircle cx=%2217%22 cy=%2223%22 r=%222.4%22 fill=%22%23fff%22 fill-opacity=%220.9%22/%3E%3Ccircle cx=%2229%22 cy=%2298%22 r=%222.2%22 fill=%22%23fff%22 fill-opacity=%220.9%22/%3E%3Ccircle cx=%22134%22 cy=%2259%22 r=%221.6%22 fill=%22%23fff%22 fill-opacity=%220.9%22/%3E%3Ccircle cx=%22116%22 cy=%22112%22 r=%221.7%22 fill=%22%23fff%22 fill-opacity=%220.9%22/%3E%3Ccircle cx=%2228%22 cy=%22146%22 r=%222.0%22 fill=%22%23fff%22 fill-opacity=%220.9%22/%3E%3Ccircle cx=%22149%22 cy=%2236%22 r=%222.5%22 fill=%22%23fff%22 fill-opacity=%220.9%22/%3E%3Ccircle cx=%22166%22 cy=%22165%22 r=%222.2%22 fill=%22%23fff%22 fill-opacity=%220.9%22/%3E%3Ccircle cx=%2220%22 cy=%22152%22 r=%222.2%22 fill=%22%23fff%22 fill-opacity=%220.9%22/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Ccircle cx=%2230%22 cy=%22118%22 r=%222.5%22 fill=%22%23fff%22 fill-opacity=%220.75%22/%3E%3Ccircle cx=%2273%22 cy=%22153%22 r=%222.9%22 fill=%22%23fff%22 fill-opacity=%220.75%22/%3E%3Ccircle cx=%22281%22 cy=%2265%22 r=%223.1%22 fill=%22%23fff%22 fill-opacity=%220.75%22/%3E%3Ccircle cx=%22291%22 cy=%2297%22 r=%222.5%22 fill=%22%23fff%22 fill-opacity=%220.75%22/%3E%3Ccircle cx=%22101%22 cy=%22195%22 r=%222.5%22 fill=%22%23fff%22 fill-opacity=%220.75%22/%3E%3Ccircle cx=%2237%22 cy=%22293%22 r=%222.5%22 fill=%22%23fff%22 fill-opacity=%220.75%22/%3E%3Ccircle cx=%22110%22 cy=%22259%22 r=%223.2%22 fill=%22%23fff%22 fill-opacity=%220.75%22/%3E%3Ccircle cx=%22223%22 cy=%22165%22 r=%223.0%22 fill=%22%23fff%22 fill-opacity=%220.75%22/%3E%3Ccircle cx=%22237%22 cy=%22190%22 r=%222.8%22 fill=%22%23fff%22 fill-opacity=%220.75%22/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22420%22 height=%22420%22%3E%3Ccircle cx=%22411%22 cy=%2297%22 r=%224.5%22 fill=%22%23fff%22 fill-opacity=%220.55%22/%3E%3Ccircle cx=%22129%22 cy=%2246%22 r=%224.3%22 fill=%22%23fff%22 fill-opacity=%220.55%22/%3E%3Ccircle cx=%22273%22 cy=%22258%22 r=%224.8%22 fill=%22%23fff%22 fill-opacity=%220.55%22/%3E%3Ccircle cx=%22378%22 cy=%22234%22 r=%223.9%22 fill=%22%23fff%22 fill-opacity=%220.55%22/%3E%3Ccircle cx=%2242%22 cy=%2265%22 r=%224.2%22 fill=%22%23fff%22 fill-opacity=%220.55%22/%3E%3Ccircle cx=%2289%22 cy=%22392%22 r=%223.9%22 fill=%22%23fff%22 fill-opacity=%220.55%22/%3E%3Ccircle cx=%22255%22 cy=%22220%22 r=%223.5%22 fill=%22%23fff%22 fill-opacity=%220.55%22/%3E%3Ccircle cx=%22347%22 cy=%2244%22 r=%224.6%22 fill=%22%23fff%22 fill-opacity=%220.55%22/%3E%3C/svg%3E");background-size:200px 200px,300px 300px,420px 420px;animation:snowfall 16s linear infinite}
+@keyframes snowfall{to{background-position:30px 200px,-40px 300px,60px 420px}}
+@media (prefers-reduced-motion: reduce){.scr::after{animation:none}}
+.scr .gar{position:absolute;left:0;right:0;top:0;height:5.2cqw;max-height:9cqh;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%2230%22 viewBox=%220 0 100 30%22%3E%3Cpath d=%22M0 3 Q25 19 50 3 T100 3%22 fill=%22none%22 stroke=%22%232b3b52%22 stroke-width=%221.6%22/%3E%3Crect x=%2210.5%22 y=%229%22 width=%224%22 height=%223.5%22 fill=%22%232b3b52%22/%3E%3Cellipse cx=%2212.5%22 cy=%2217%22 rx=%224%22 ry=%225.2%22 fill=%22%23e0453a%22/%3E%3Cellipse cx=%2211.2%22 cy=%2215.5%22 rx=%221.3%22 ry=%221.8%22 fill=%22%23fff%22 opacity=%22.55%22/%3E%3Crect x=%2235.5%22 y=%229%22 width=%224%22 height=%223.5%22 fill=%22%232b3b52%22/%3E%3Cellipse cx=%2237.5%22 cy=%2217%22 rx=%224%22 ry=%225.2%22 fill=%22%23f6d66f%22/%3E%3Cellipse cx=%2236.2%22 cy=%2215.5%22 rx=%221.3%22 ry=%221.8%22 fill=%22%23fff%22 opacity=%22.55%22/%3E%3Crect x=%2260.5%22 y=%229%22 width=%224%22 height=%223.5%22 fill=%22%232b3b52%22/%3E%3Cellipse cx=%2262.5%22 cy=%2217%22 rx=%224%22 ry=%225.2%22 fill=%22%237fc4ff%22/%3E%3Cellipse cx=%2261.2%22 cy=%2215.5%22 rx=%221.3%22 ry=%221.8%22 fill=%22%23fff%22 opacity=%22.55%22/%3E%3Crect x=%2285.5%22 y=%229%22 width=%224%22 height=%223.5%22 fill=%22%232b3b52%22/%3E%3Cellipse cx=%2287.5%22 cy=%2217%22 rx=%224%22 ry=%225.2%22 fill=%22%235fd08a%22/%3E%3Cellipse cx=%2286.2%22 cy=%2215.5%22 rx=%221.3%22 ry=%221.8%22 fill=%22%23fff%22 opacity=%22.55%22/%3E%3C/svg%3E") repeat-x left top;background-size:auto 100%;z-index:2;pointer-events:none}
+.scr .fir{position:absolute;bottom:0;width:15cqw;height:9.4cqw;max-height:20cqh;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22240%22 height=%22150%22 viewBox=%220 0 240 150%22%3E%3Cpath d=%22M0 140 Q110 120 232 18%22 fill=%22none%22 stroke=%22%233b2a1c%22 stroke-width=%225%22/%3E%3Cline x1=%220.0%22 y1=%22140.0%22 x2=%220.0%22 y2=%22114.0%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%220.0%22 y1=%22140.0%22 x2=%2224.4%22 y2=%22148.9%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%228.8%22 y1=%22138.3%22 x2=%228.8%22 y2=%22112.8%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%228.8%22 y1=%22138.3%22 x2=%2232.7%22 y2=%22147.0%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2217.7%22 y1=%22136.3%22 x2=%2217.7%22 y2=%22111.4%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2217.7%22 y1=%22136.3%22 x2=%2241.1%22 y2=%22144.8%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2226.6%22 y1=%22134.0%22 x2=%2226.6%22 y2=%22109.7%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2226.6%22 y1=%22134.0%22 x2=%2249.4%22 y2=%22142.3%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2235.5%22 y1=%22131.5%22 x2=%2235.5%22 y2=%22107.7%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2235.5%22 y1=%22131.5%22 x2=%2257.8%22 y2=%22139.6%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2244.5%22 y1=%22128.7%22 x2=%2244.5%22 y2=%22105.5%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2244.5%22 y1=%22128.7%22 x2=%2266.3%22 y2=%22136.7%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2253.5%22 y1=%22125.7%22 x2=%2253.5%22 y2=%22103.0%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2253.5%22 y1=%22125.7%22 x2=%2274.8%22 y2=%22133.4%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2262.5%22 y1=%22122.4%22 x2=%2262.5%22 y2=%22100.3%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2262.5%22 y1=%22122.4%22 x2=%2283.3%22 y2=%22129.9%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2271.6%22 y1=%22118.8%22 x2=%2271.6%22 y2=%2297.3%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2271.6%22 y1=%22118.8%22 x2=%2291.9%22 y2=%22126.2%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2280.8%22 y1=%22115.0%22 x2=%2280.8%22 y2=%2294.0%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2280.8%22 y1=%22115.0%22 x2=%22100.5%22 y2=%22122.1%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2289.9%22 y1=%22110.9%22 x2=%2289.9%22 y2=%2290.5%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2289.9%22 y1=%22110.9%22 x2=%22109.1%22 y2=%22117.9%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2299.1%22 y1=%22106.5%22 x2=%2299.1%22 y2=%2286.7%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%2299.1%22 y1=%22106.5%22 x2=%22117.8%22 y2=%22113.3%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22108.4%22 y1=%22101.9%22 x2=%22108.4%22 y2=%2282.6%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22108.4%22 y1=%22101.9%22 x2=%22126.5%22 y2=%22108.5%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22117.6%22 y1=%2297.0%22 x2=%22117.6%22 y2=%2278.3%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22117.6%22 y1=%2297.0%22 x2=%22135.2%22 y2=%22103.4%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22127.0%22 y1=%2291.9%22 x2=%22127.0%22 y2=%2273.7%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22127.0%22 y1=%2291.9%22 x2=%22144.0%22 y2=%2298.1%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22136.3%22 y1=%2286.5%22 x2=%22136.3%22 y2=%2268.9%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22136.3%22 y1=%2286.5%22 x2=%22152.9%22 y2=%2292.5%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22145.7%22 y1=%2280.8%22 x2=%22145.7%22 y2=%2263.8%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22145.7%22 y1=%2280.8%22 x2=%22161.7%22 y2=%2286.6%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22155.1%22 y1=%2274.9%22 x2=%22155.1%22 y2=%2258.4%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22155.1%22 y1=%2274.9%22 x2=%22170.6%22 y2=%2280.5%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22164.6%22 y1=%2268.7%22 x2=%22164.6%22 y2=%2252.8%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22164.6%22 y1=%2268.7%22 x2=%22179.6%22 y2=%2274.1%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22174.1%22 y1=%2262.2%22 x2=%22174.1%22 y2=%2246.9%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22174.1%22 y1=%2262.2%22 x2=%22188.6%22 y2=%2267.5%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22183.7%22 y1=%2255.5%22 x2=%22183.7%22 y2=%2240.7%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22183.7%22 y1=%2255.5%22 x2=%22197.6%22 y2=%2260.6%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22193.3%22 y1=%2248.5%22 x2=%22193.3%22 y2=%2234.3%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22193.3%22 y1=%2248.5%22 x2=%22206.6%22 y2=%2253.4%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22202.9%22 y1=%2241.3%22 x2=%22202.9%22 y2=%2227.6%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22202.9%22 y1=%2241.3%22 x2=%22215.7%22 y2=%2246.0%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22212.6%22 y1=%2233.8%22 x2=%22212.6%22 y2=%2220.7%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22212.6%22 y1=%2233.8%22 x2=%22224.9%22 y2=%2238.3%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22222.3%22 y1=%2226.0%22 x2=%22222.3%22 y2=%2213.5%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22222.3%22 y1=%2226.0%22 x2=%22234.1%22 y2=%2230.3%22 stroke=%22%2326834f%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22232.0%22 y1=%2218.0%22 x2=%22232.0%22 y2=%226.0%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Cline x1=%22232.0%22 y1=%2218.0%22 x2=%22243.3%22 y2=%2222.1%22 stroke=%22%231e6a43%22 stroke-width=%223.2%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%2260%22 cy=%22126%22 r=%226%22 fill=%22%23e0453a%22/%3E%3Ccircle cx=%2258%22 cy=%22124%22 r=%221.8%22 fill=%22%23fff%22 opacity=%22.6%22/%3E%3Ccircle cx=%22118%22 cy=%22100%22 r=%226%22 fill=%22%23f6d66f%22/%3E%3Ccircle cx=%22116%22 cy=%2298%22 r=%221.8%22 fill=%22%23fff%22 opacity=%22.6%22/%3E%3Ccircle cx=%22170%22 cy=%2264%22 r=%226%22 fill=%22%23e0453a%22/%3E%3Ccircle cx=%22168%22 cy=%2262%22 r=%221.8%22 fill=%22%23fff%22 opacity=%22.6%22/%3E%3Ccircle cx=%22205%22 cy=%2236%22 r=%226%22 fill=%22%23f6d66f%22/%3E%3Ccircle cx=%22203%22 cy=%2234%22 r=%221.8%22 fill=%22%23fff%22 opacity=%22.6%22/%3E%3C/svg%3E") no-repeat center/contain;z-index:2;pointer-events:none}
+.scr .fir.l{left:0}.scr .fir.r{right:0;transform:scaleX(-1)}
+.scr.res .fir{display:none}
+.scr.res .in{padding:5.5cqw 0 1cqw}
+.scr .in{position:relative;z-index:3;width:84%;max-height:100%;box-sizing:border-box;padding:6.5cqw 0 3cqw;display:flex;flex-direction:column;align-items:center;gap:1.6cqw}
+.scr .k{font-family:var(--f-label);letter-spacing:.35em;text-transform:uppercase;font-size:2cqw;color:#a9cdf5}
+.scr .k::before,.scr .k::after{content:"\2744";color:#f6d66f;margin:0 .9em;letter-spacing:0}
+.scr h1{font-size:min(7.2cqw,12.5cqh);line-height:1.02;margin:0;text-transform:uppercase;text-wrap:balance;letter-spacing:.01em;color:#f6d66f;text-shadow:0 .3cqw 0 rgba(0,0,0,.35),0 0 3cqw rgba(246,214,111,.35)}
+.scr.bg-paper h1{color:#9a2218;text-shadow:none}
+.scr h3{font-size:min(3.2cqw,5.6cqh);margin:0;font-weight:400;font-style:italic}
+.scr p{font-size:min(2.6cqw,4.6cqh);line-height:1.35;margin:0;white-space:pre-wrap;text-wrap:balance;max-width:92%}
+.scr .stampbig{border:.5cqw solid #ff6b5b;color:#ff7b6b;font-family:var(--f-label);font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:3.4cqw;padding:.6cqw 2.6cqw;transform:rotate(-3deg)}
 .scr.bg-paper .stampbig{color:#9a2218;border-color:#9a2218}
-.scr .hintcard{background:rgba(239,230,200,.96);color:#26231c;padding:3cqw 4cqw;box-shadow:0 1cqw 3cqw rgba(0,0,0,.5);border:.3cqw solid #26231c;max-width:90%}
+.scr .hintcard{background:rgba(250,244,222,.97);color:#1d1a14;padding:3cqw 4cqw;box-shadow:0 1cqw 3cqw rgba(0,0,0,.5);border:.4cqw solid #f6d66f;outline:.3cqw solid #b5271f;outline-offset:-1.3cqw;max-width:90%}
 .scr .hintcard p{font-size:3.6cqw;max-width:100%;font-family:var(--f-type);font-weight:500}
 .scr .big{font-family:var(--f-display);font-weight:700;font-size:16cqw;line-height:1;font-variant-numeric:tabular-nums}
 .scr .codebig{font-family:var(--f-display);font-weight:700;font-size:13cqw;line-height:1;letter-spacing:.14em;text-transform:uppercase}
 .scr .qr{background:#fff;padding:1.4cqw;display:inline-block;line-height:0}
 .scr .qr img,.scr .qr canvas{width:22cqw!important;height:22cqw!important;display:block}
 .scr .url{font-family:var(--f-type);font-size:2.2cqw;opacity:.9;word-break:break-all}
-.scr .chip{position:absolute;right:2cqw;bottom:1.6cqw;font-family:var(--f-label);letter-spacing:.14em;font-size:2.6cqw;padding:.4cqw 1.6cqw;background:rgba(0,0,0,.55);color:#efe6c8;border:.2cqw solid rgba(239,230,200,.6);font-variant-numeric:tabular-nums}
+.scr .chip{z-index:3;position:absolute;right:2cqw;bottom:1.6cqw;font-family:var(--f-label);letter-spacing:.14em;font-size:2.6cqw;padding:.4cqw 1.6cqw;background:rgba(0,0,0,.55);color:#efe6c8;border:.2cqw solid rgba(239,230,200,.6);font-variant-numeric:tabular-nums}
 .scr.bg-paper .chip{background:rgba(255,255,255,.6);color:#26231c;border-color:#26231c}
 .scr .rt{width:100%;border-collapse:collapse;font-family:var(--f-type);font-size:2.3cqw}
 .scr .rt th{font-family:var(--f-label);letter-spacing:.14em;text-transform:uppercase;font-size:1.7cqw;opacity:.8;padding:.5cqw 1cqw;text-align:left;border-bottom:.3cqw solid currentColor}
-.scr .rt td{padding:.35cqw 1cqw;border-bottom:.15cqw solid rgba(239,230,200,.3);text-align:left}
+.scr .rt td{padding:0 1cqw;border-bottom:.15cqw solid rgba(239,230,200,.3);text-align:left}
 .scr .rt .n{text-align:right;font-variant-numeric:tabular-nums}
-.scr .rt tr.top td{color:#f1d27a;font-weight:700}
-.scr .rule{width:30%;border-top:.4cqw double currentColor;opacity:.7}
+.scr .rt tr.top td{color:#f6d66f;font-weight:700}
+.scr .rt td{height:var(--rh);padding-top:0;padding-bottom:0;line-height:1}
+.scr .rt th{border-bottom-color:#f6d66f}
+.scr .rule{width:30%;border-top:.4cqw double #f6d66f}
 .fs{position:fixed;inset:0;z-index:1000;background:#000}
 .fs .stage{position:absolute;inset:0}
 .fs .ctrl{position:absolute;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:10px;background:rgba(0,0,0,.72);opacity:0;transition:opacity .2s;z-index:2}
@@ -215,9 +227,9 @@ body.screenmode .fs{display:block}
         <div class="f"><label class="label" for="cBr">Перерыв, мин (0 = нет)</label><input type="number" id="cBr" min="0" max="120" inputmode="numeric"></div>
         <div class="f"><label class="label" for="cP2">После перерыва, мин (0 = нет)</label><input type="number" id="cP2" min="1" max="300" inputmode="numeric"></div>
       </div>
-      <div class="grid" style="grid-template-columns:repeat(2,1fr);display:none">
-        <div class="f"><label class="label" for="cRA">Гонорар за верный ответ, $</label><input type="number" id="cRA" min="0" step="50" inputmode="numeric"></div>
-        <div class="f"><label class="label" for="cRT">Расход на одну поездку, $</label><input type="number" id="cRT" min="0" step="5" inputmode="numeric"></div>
+      <div class="grid" style="grid-template-columns:repeat(2,1fr)">
+        <div class="f"><label class="label" for="cRA">Гонорар за верный ответ, ₸</label><input type="number" id="cRA" min="0" step="50" inputmode="numeric"></div>
+        <div class="f"><label class="label" for="cRT">Расход на одну поездку, ₸</label><input type="number" id="cRT" min="0" step="5" inputmode="numeric"></div>
       </div>
       <label class="row"><input type="checkbox" id="cTimer"> <span>Показывать таймер в углу экрана зала</span></label>
       <label class="row"><input type="checkbox" id="cClear"> <span>Убирать заставку при старте игры</span></label>
@@ -254,17 +266,17 @@ body.screenmode .fs{display:block}
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-<script src="../hq.js?v=2"></script>
+<script src="../hq.js?v=3"></script>
 <script>
 /* ============ ЗАГОТОВКИ ============ */
 const KEY='heist-host-v1';
 const PLAYER_URL='https://ivanlyssov.github.io/forte-heist/';
 const defaults=()=>({
-  cfg:{rateAns:0,rateTrip:0,p1:75,br:0,p2:0,showTimer:true,clearOnStart:true,idleBg:'wall',idleImg:'',playerUrl:PLAYER_URL},
+  cfg:{rateAns:500,rateTrip:20,p1:75,br:0,p2:0,showTimer:true,clearOnStart:true,idleBg:'wall',idleImg:'',playerUrl:PLAYER_URL},
   code:'',
   scenes:[
     {id:'join',kind:'scene',role:'join',name:'Код игры и QR',kicker:'Откройте ссылку и введите код своей команды',title:'Вход в дело',sub:'',text:'',bg:'night',img:''},
-    {id:'intro',kind:'scene',role:'intro',name:'Начальная заставка',kicker:'Полиция Снежинска · Дело № 2912-29',title:'Новогоднее ограбление',sub:'Вторник, 29 декабря 2026',text:'В ночь на 29 декабря из хранилища банка «Полярный» (Ц-10) пропал призовой фонд новогодней лотереи: 10 000 000 ₸ наличными. Сейф открыт ключом, без взлома.\nДело ведёт капитан Айдар Морозко. Ему нужна ваша помощь: у вас справочник, газета и доступ к городским картотекам.',bg:'wall',img:''},
+    {id:'intro',kind:'scene',role:'intro',name:'Начальная заставка',kicker:'Полиция Снежинска · Дело № 2912-29',title:'Новогоднее ограбление',sub:'Вторник, 29 декабря 2026',text:'В ночь на 29 декабря из хранилища банка «Полярный» (Ц-10) пропал призовой фонд новогодней лотереи: 10 000 000 ₸ наличными. Сейф открыт ключом, без взлома.\nДело ведёт капитан Айдар Морозко. Ему нужна ваша помощь: у вас справочник, газета и доступ к городским картотекам.',bg:'wall',img:''},
     {id:'brk',kind:'scene',role:'break',name:'Пауза (не используется)',kicker:'Пауза',title:'Вернёмся через',sub:'',text:'Не обсуждайте дело с другими командами. Бумаги остаются на столах.',bg:'night',img:''},
     {id:'fin',kind:'scene',role:'finale',name:'Финал',kicker:'Время вышло',title:'Спасибо за игру',sub:'',text:'Время вышло. Сдавайте заключение следствия. Итоги объявит ведущий.',bg:'red',img:''}
   ],
@@ -282,7 +294,7 @@ const defaults=()=>({
 });
 let ST=load();
 function load(){
-  try{const s=localStorage.getItem(KEY);if(s){const o=JSON.parse(s);const d=defaults();return Object.assign(d,o,{cfg:Object.assign(d.cfg,o.cfg||{}),run:Object.assign(d.run,o.run||{})});}}catch(e){}
+  try{const s=localStorage.getItem(KEY);if(s){const o=JSON.parse(s.replace(/Понедельник, 29 декабря/g,'Вторник, 29 декабря'));const d=defaults();if(o.cfg&&!o.cfg.rateAns&&!o.cfg.rateTrip){delete o.cfg.rateAns;delete o.cfg.rateTrip;}return Object.assign(d,o,{cfg:Object.assign(d.cfg,o.cfg||{}),run:Object.assign(d.run,o.run||{})});}}catch(e){}
   return defaults();
 }
 const bc=('BroadcastChannel' in window)?new BroadcastChannel('heist-host'):null;
@@ -368,11 +380,11 @@ function gradesOf(t){const g=t.grades||{};let y=0,n=0;QLAB.forEach(q=>{if(g[q[0]
 function standings(){
   const rows=TEAMS.map(t=>{const g=gradesOf(t),trips=(t.log||[]).length;
     return {id:t.id,n:t.n,name:tName(t),pts:g.y,trips,fee:Math.max(0,g.y*(ST.cfg.rateAns||0)-trips*(ST.cfg.rateTrip||0)),started:!!t.name,graded:g.y+g.n};});
-  rows.sort((a,b)=>b.pts-a.pts||a.trips-b.trips||a.n-b.n);
-  rows.forEach((r,i)=>{r.place=(i&&rows[i-1].pts===r.pts&&rows[i-1].trips===r.trips)?rows[i-1].place:i+1;});
+  rows.sort((a,b)=>b.fee-a.fee||b.pts-a.pts||a.trips-b.trips||a.n-b.n);
+  rows.forEach((r,i)=>{r.place=(i&&rows[i-1].pts===r.pts&&rows[i-1].fee===r.fee)?rows[i-1].place:i+1;});
   return rows;
 }
-const money=v=>'$'+Math.round(v).toLocaleString('en-US');
+const money=v=>Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0')+'\u00a0\u20b8';
 function renderTeams(){
   renderGive();renderAnswers();
   const box=$('teamsList');if(!box)return;
@@ -402,9 +414,9 @@ function renderAnswers(){
       +'<button type="button" class="btn small alt'+(g[q[0]]===false?' on-n':'')+'" data-g="'+esc(t.id)+'|'+q[0]+'|0">Неверно</button></div></div>').join('')+'</details>';
   }).join('')||'<p class="hint">Пока никто не сдал ответы.</p>';
   const rows=standings();
-  rb.innerHTML='<table class="res"><thead><tr><th class="n">Место</th><th>Команда</th><th class="n">Баллы</th><th class="n">Поездок</th></tr></thead><tbody>'
-    +rows.map(r=>'<tr><td class="n">'+r.place+'</td><td>'+esc(r.name)+(r.started?'':' <span class="hint">(не входили)</span>')+'</td><td class="n">'+r.pts+'</td><td class="n">'+r.trips+'</td></tr>').join('')
-    +'</tbody></table><p class="hint">При равных баллах выше команда с меньшим числом поездок.</p>';
+  rb.innerHTML='<table class="res"><thead><tr><th class="n">Место</th><th>Команда</th><th class="n">Баллы</th><th class="n">Поездок</th><th class="n">Гонорар</th></tr></thead><tbody>'
+    +rows.map(r=>'<tr><td class="n">'+r.place+'</td><td>'+esc(r.name)+(r.started?'':' <span class="hint">(не входили)</span>')+'</td><td class="n">'+r.pts+'</td><td class="n">'+r.trips+'</td><td class="n">'+money(r.fee)+'</td></tr>').join('')
+    +'</tbody></table><p class="hint">Гонорар = баллы × '+money(ST.cfg.rateAns)+' − поездки × '+money(ST.cfg.rateTrip)+', не ниже нуля. Места по гонорару, при равенстве по баллам.</p>';
 }
 document.addEventListener('click',async e=>{
   const b=e.target.closest&&e.target.closest('[data-g]');if(!b)return;
@@ -489,8 +501,9 @@ function renderScreen(host,st){
   let inner='';
   if(isRes){
     const rows=(st.results&&st.results.rows)||[];
-    inner='<div class="in"><div class="k">Полиция Снежинска · Дело № 2912-29</div><h1 style="font-size:'+(rows.length>9?3.4:5)+'cqw;margin:0 0 .6cqw">Итоги дела</h1><table class="rt" style="font-size:'+(rows.length>12?1.75:rows.length>9?2:2.3)+'cqw"><thead><tr><th class="n">Место</th><th>Команда</th><th class="n">Баллы</th><th class="n">Поездок</th></tr></thead><tbody>'
-      +rows.map(r=>'<tr'+(r.place===1?' class="top"':'')+'><td class="n">'+r.place+'</td><td>'+esc(r.name)+'</td><td class="n">'+r.pts+'</td><td class="n">'+r.trips+'</td></tr>').join('')+'</tbody></table></div>';
+    const N=Math.max(rows.length,1);
+    inner='<div class="in" style="gap:1.2cqh;width:92%"><div class="k" style="font-size:min(1.8cqw,3cqh)">Полиция Снежинска · Дело № 2912-29</div><h1 style="font-size:min(5cqw,8.5cqh);margin:0">Итоги дела</h1><table class="rt" style="--rh:calc(70cqh/'+(N+1)+');font-size:min(2.4cqw,calc(70cqh/'+(N+1)+'*.6))"><thead><tr><th class="n">Место</th><th>Команда</th><th class="n">Баллы</th><th class="n">Поездок</th><th class="n">Гонорар</th></tr></thead><tbody>'
+      +rows.map(r=>'<tr'+(r.place===1?' class="top"':'')+'><td class="n">'+r.place+'</td><td>'+esc(r.name)+'</td><td class="n">'+r.pts+'</td><td class="n">'+r.trips+'</td><td class="n">'+money(r.fee)+'</td></tr>').join('')+'</tbody></table></div>';
   }else if(!sc){
     inner='<div class="in"><div class="k">Полиция Снежинска</div><h1>Новогоднее ограбление</h1><div class="rule"></div><h3>Дело № 2912-29</h3></div>';
   }else if(sc.role==='join'){
@@ -507,11 +520,11 @@ function renderScreen(host,st){
   }
   const tt=st.cfg.showTimer?timerText(st):'';
   const chip=tt&&!isRes&&!(sc&&sc.role==='break'&&st.run.state==='paused')?'<div class="chip" data-chip>'+esc(tt)+'</div>':'';
-  const cls='scr bg-'+bg+(img?' has-img':'');
+  const cls='scr bg-'+bg+(img?' has-img':'')+(isRes?' res':'');
   const style=img?'background-image:url('+JSON.stringify(img)+');':'';
   const sig=cls+'|'+style.length+'|'+inner;
   if(host._sig!==sig){
-    host.innerHTML='<div class="'+cls+'" style=\''+style.replace(/'/g,'%27')+'\'>'+inner+chip+'</div>';host._sig=sig;
+    host.innerHTML='<div class="'+cls+'" style=\''+style.replace(/'/g,'%27')+'\'><i class="gar"></i><i class="fir l"></i><i class="fir r"></i>'+inner+chip+'</div>';host._sig=sig;
     const q=host.querySelector('[data-qr]');
     if(q&&window.QRCode){try{new QRCode(q,{text:joinUrlOf(st),width:256,height:256,correctLevel:QRCode.CorrectLevel.M});}catch(e){}}
   }else{
