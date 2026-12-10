@@ -515,7 +515,7 @@ function renderScreen(host,st){
       +rows.map(r=>'<div class="r'+(r.place===1?' top':'')+'"><span class="p">'+r.place+'</span><span class="n">'+esc(r.name)+'</span><span class="c">'+r.pts+'</span><span class="c">'+r.trips+'</span><span class="c s">'+money(r.fee)+'</span></div>').join('')+'</div>'+tape;
     tm='';
   }else if(!sc){
-    inner='<div class="bgw"></div><div class="pill">Forte · 10 декабря 2026</div><div class="col"><div class="lab">Полиция Снежинска · Дело № 2912-29</div><div class="ttl" style="font-size:150px">Новогоднее<br>ограбление</div></div>'+ring('../img/s_title.jpg')+tape;
+    inner='<div class="bgw"></div><div class="pill">Forte · 10 декабря 2026</div><div class="col"><div class="lab">Полиция Снежинска · Дело № 2912-29</div><div class="ttl" style="font-size:124px">Новогоднее<br>ограбление</div></div>'+ring('../img/s_title.jpg')+tape;
   }else if(sc.role==='join'){
     inner='<div class="bgw"></div><div class="pill">'+esc(sc.title||'Вход в дело')+'</div><div class="col"><div class="lab">'+esc(sc.kicker||'')+'</div><div class="ttl" style="font-size:120px">Вход<br>в дело</div><div class="url">'+esc(joinUrlOf(st))+'</div><div class="txt" style="font-size:36px">Код команды выдаст ведущий</div></div><div class="qrb"><div data-qr></div></div>'+tape;
   }else if(sc.kind==='scene'||sc.role){
